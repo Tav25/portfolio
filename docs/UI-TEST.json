@@ -12,13 +12,13 @@
   "desktop": {
     "w": 1487,
     "scroll": 1487,
-    "hero": 410.921875,
-    "grid": 579.71875
+    "hero": 493.96875,
+    "grid": 686.96875
   },
   "mobile": {
     "w": 390,
     "scroll": 390,
-    "grid": 360
+    "grid": 358
   },
   "errors": [],
   "consoleErrors": [],

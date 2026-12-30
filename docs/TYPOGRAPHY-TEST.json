@@ -1,0 +1,517 @@
+{
+  "browser": "158.0.8127.0",
+  "checks": [
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 1487,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1487,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 1280,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1280,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 1024,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1024,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 768,
+      "root": 16,
+      "expanded": false,
+      "scroll": 768,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 390,
+      "root": 16,
+      "expanded": false,
+      "scroll": 390,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": false,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 740,
+      "root": 32,
+      "expanded": false,
+      "scroll": 740,
+      "min": 28,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": true,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 1487,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1487,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 1280,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1280,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 1024,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1024,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 768,
+      "root": 16,
+      "expanded": false,
+      "scroll": 768,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 390,
+      "root": 16,
+      "expanded": false,
+      "scroll": 390,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 320,
+      "root": 16,
+      "expanded": false,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 740,
+      "root": 32,
+      "expanded": false,
+      "scroll": 740,
+      "min": 28,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/",
+      "lang": "ru",
+      "width": 320,
+      "root": 16,
+      "expanded": true,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 1280,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1280,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 768,
+      "root": 16,
+      "expanded": false,
+      "scroll": 768,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 390,
+      "root": 16,
+      "expanded": false,
+      "scroll": 390,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": false,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 740,
+      "root": 32,
+      "expanded": false,
+      "scroll": 740,
+      "min": 28,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/order-intake",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": true,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 1280,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1280,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 768,
+      "root": 16,
+      "expanded": false,
+      "scroll": 768,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 390,
+      "root": 16,
+      "expanded": false,
+      "scroll": 390,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": false,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 740,
+      "root": 32,
+      "expanded": false,
+      "scroll": 740,
+      "min": 28,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/operations",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": true,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 1280,
+      "root": 16,
+      "expanded": false,
+      "scroll": 1280,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 768,
+      "root": 16,
+      "expanded": false,
+      "scroll": 768,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 390,
+      "root": 16,
+      "expanded": false,
+      "scroll": 390,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": false,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 740,
+      "root": 32,
+      "expanded": false,
+      "scroll": 740,
+      "min": 28,
+      "small": [],
+      "clipped": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "lang": "en",
+      "width": 320,
+      "root": 16,
+      "expanded": true,
+      "scroll": 320,
+      "min": 14,
+      "small": [],
+      "clipped": []
+    }
+  ],
+  "violations": [],
+  "errors": [],
+  "axe": [
+    {
+      "path": "/",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".primary[href$=\"#work\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".spark"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "h4"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".tutor > p"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".tutor-search > span > i"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "#project-react-game > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-ar-experiment > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-tube-parser > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-audio-workflow > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-interactive-events > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-calculation-tools > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#project-ai-lab-document-intake > .preview[role=\"img\"] > .generic.preview-body > strong"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".primary[href$=\"#lab\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/demo/order-intake",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "b:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "b:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "b:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/demo/operations",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "path": "/demo/gem-puzzle",
+      "violations": [],
+      "incomplete": []
+    }
+  ]
+}

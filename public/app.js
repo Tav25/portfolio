@@ -18,7 +18,7 @@ function link(url,cls,txt){const safe=safeUrl(url);if(!safe)return null;const a=
 function initLanguage(){
   document.documentElement.lang=language;
   document.querySelectorAll('[data-text]').forEach(x=>{x.textContent=tr(x.dataset.text)});
-  $('#locale').firstChild.textContent=language.toUpperCase()+' '; $('#locale').querySelector('span').textContent=language==='en'?'/ RU':'/ EN';$('#locale').setAttribute('aria-label',tr('language'));
+  $('#locale').firstChild.textContent=language.toUpperCase()+' '; $('#locale').querySelector('span').textContent=language==='en'?'/ RU':'/ EN';$('#locale').setAttribute('aria-label',language.toUpperCase()+' / '+(language==='en'?'RU':'EN')+' — '+tr('language'));
   $('#chat-input').placeholder=tr('placeholder');$('#close-case').setAttribute('aria-label',tr('close'));
   renderMode();renderFilters();renderProjects();renderIndex();
   if(!history.length)renderSuggestions(tr('suggestions'));

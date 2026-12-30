@@ -67,3 +67,7 @@ npm run test:browser
 ```
 
 The test launches the same local server on an ephemeral port, checks the main page, case modal, filters, EN/RU, live HTTP requests to local chat and all three demos, then saves screenshots and a JSON report in the ignored `browser-test-output/` directory. Browser installation requires network access. Existing Chromium can be chosen with `BROWSER_EXECUTABLE_PATH`. This is a local test; the real OpenRouter service is not called.
+
+### Проверка визуального качества
+
+`npm run test:typography` — проверка читабельности, reflow, 200% размера текста и пользовательских межбуквенных/строчных интервалов в реальном Chromium. Условия теста и целевая типографическая шкала описаны в [отчете](docs/TEST-REPORT.md) и [журнале решений](docs/DECISIONS.md). Для автоматического аудита axe-core передайте `AXE_PATH` (путь к axe.min.js); Playwright, Chromium и axe-core нужны только при разработке.
