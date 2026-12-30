@@ -71,3 +71,5 @@ The test launches the same local server on an ephemeral port, checks the main pa
 ### Проверка визуального качества
 
 `npm run test:typography` — проверка читабельности, reflow, 200% размера текста и пользовательских межбуквенных/строчных интервалов в реальном Chromium. Условия теста и целевая типографическая шкала описаны в [отчете](docs/TEST-REPORT.md) и [журнале решений](docs/DECISIONS.md). Для автоматического аудита axe-core передайте `AXE_PATH` (путь к axe.min.js); Playwright, Chromium и axe-core нужны только при разработке.
+
+`npm run test:layout` — регрессионный тест всей сетки проектов в обоих языках, десять ширин экрана (в том числе 1857 и 1920 px), фильтры, пропорции превью и положение кнопок. [Визуальные доказательства и результаты](docs/TEST-REPORT.md).

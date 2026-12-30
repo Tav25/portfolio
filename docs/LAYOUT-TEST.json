@@ -1,0 +1,3483 @@
+{
+  "browser": "158.0.8127.0",
+  "configurations": [
+    {
+      "lang": "en",
+      "width": 1920,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 637,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1920
+    },
+    {
+      "lang": "en",
+      "width": 1857,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 637,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "en",
+      "width": 1487,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 578,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 699,
+          "h": 310,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 699,
+          "h": 310,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 341,
+          "h": 519,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 341,
+          "h": 519,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 341,
+          "h": 574,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 341,
+          "h": 519,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 460,
+          "h": 553,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1487
+    },
+    {
+      "lang": "en",
+      "width": 1280,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 644,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 595,
+          "h": 309,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1280
+    },
+    {
+      "lang": "en",
+      "width": 1120,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 662,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 515,
+          "h": 637,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 515,
+          "h": 577,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1120
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 636,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 475,
+          "h": 557,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1024
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 610,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 347,
+          "h": 579,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 347,
+          "h": 585,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 347,
+          "h": 610,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 347,
+          "h": 579,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 347,
+          "h": 585,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 347,
+          "h": 610,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 347,
+          "h": 571,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 347,
+          "h": 540,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 347,
+          "h": 540,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 768
+    },
+    {
+      "lang": "en",
+      "width": 640,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 716,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 608,
+          "h": 681,
+          "previewW": 582,
+          "previewH": 364,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 608,
+          "h": 706,
+          "previewW": 582,
+          "previewH": 364,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 640
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 589,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 358,
+          "h": 583,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 358,
+          "h": 558,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 358,
+          "h": 589,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 358,
+          "h": 583,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 358,
+          "h": 579,
+          "previewW": 332,
+          "previewH": 208,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 358,
+          "h": 548,
+          "previewW": 332,
+          "previewH": 208,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 358,
+          "h": 532,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 390
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 604,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 288,
+          "h": 575,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 288,
+          "h": 604,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 288,
+          "h": 575,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 288,
+          "h": 604,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 288,
+          "h": 541,
+          "previewW": 262,
+          "previewH": 164,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 288,
+          "h": 566,
+          "previewW": 262,
+          "previewH": 164,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 288,
+          "h": 477,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 288,
+          "h": 502,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 288,
+          "h": 502,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 288,
+          "h": 502,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 320
+    },
+    {
+      "lang": "en",
+      "width": 1857,
+      "filter": "Automation",
+      "cardCount": 5,
+      "maxHeight": 704,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "en",
+      "width": 1857,
+      "filter": "Web app",
+      "cardCount": 2,
+      "maxHeight": 359,
+      "cards": [
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "en",
+      "width": 1857,
+      "filter": "Games",
+      "cardCount": 2,
+      "maxHeight": 359,
+      "cards": [
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "en",
+      "width": 1857,
+      "filter": "Tools",
+      "cardCount": 7,
+      "maxHeight": 704,
+      "cards": [
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 680,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "ru",
+      "width": 1920,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 637,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1920
+    },
+    {
+      "lang": "ru",
+      "width": 1857,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 637,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 426,
+          "h": 564,
+          "previewW": 390,
+          "previewH": 195,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 613,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 637,
+          "previewW": 537,
+          "previewH": 268,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "ru",
+      "width": 1487,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 614,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 699,
+          "h": 336,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 699,
+          "h": 360,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 699,
+          "h": 335,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 699,
+          "h": 307,
+          "previewW": 323,
+          "previewH": 202,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 341,
+          "h": 519,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 341,
+          "h": 543,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 341,
+          "h": 610,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 341,
+          "h": 519,
+          "previewW": 305,
+          "previewH": 153,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 460,
+          "h": 614,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 460,
+          "h": 578,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 460,
+          "h": 603,
+          "previewW": 424,
+          "previewH": 212,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1487
+    },
+    {
+      "lang": "ru",
+      "width": 1280,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 644,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 595,
+          "h": 381,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 595,
+          "h": 415,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 595,
+          "h": 358,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 595,
+          "h": 381,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 595,
+          "h": 333,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 595,
+          "h": 358,
+          "previewW": 272,
+          "previewH": 170,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 595,
+          "h": 619,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 595,
+          "h": 644,
+          "previewW": 559,
+          "previewH": 280,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1280
+    },
+    {
+      "lang": "ru",
+      "width": 1120,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 662,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 515,
+          "h": 662,
+          "previewW": 479,
+          "previewH": 299,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 515,
+          "h": 577,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 515,
+          "h": 577,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 515,
+          "h": 602,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 515,
+          "h": 627,
+          "previewW": 479,
+          "previewH": 240,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1120
+    },
+    {
+      "lang": "ru",
+      "width": 1024,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 661,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 475,
+          "h": 661,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 475,
+          "h": 636,
+          "previewW": 439,
+          "previewH": 274,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 475,
+          "h": 557,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 475,
+          "h": 581,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 475,
+          "h": 606,
+          "previewW": 439,
+          "previewH": 220,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1024
+    },
+    {
+      "lang": "ru",
+      "width": 768,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 687,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 347,
+          "h": 627,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 347,
+          "h": 687,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 347,
+          "h": 635,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 347,
+          "h": 656,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 347,
+          "h": 610,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 347,
+          "h": 610,
+          "previewW": 311,
+          "previewH": 194,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 347,
+          "h": 571,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 347,
+          "h": 515,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 347,
+          "h": 544,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 347,
+          "h": 569,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 347,
+          "h": 540,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 347,
+          "h": 565,
+          "previewW": 311,
+          "previewH": 156,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 768
+    },
+    {
+      "lang": "ru",
+      "width": 640,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 716,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 608,
+          "h": 716,
+          "previewW": 572,
+          "previewH": 358,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 608,
+          "h": 706,
+          "previewW": 582,
+          "previewH": 364,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 608,
+          "h": 706,
+          "previewW": 582,
+          "previewH": 364,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 608,
+          "h": 609,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 608,
+          "h": 633,
+          "previewW": 582,
+          "previewH": 291,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 640
+    },
+    {
+      "lang": "ru",
+      "width": 390,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 639,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 358,
+          "h": 583,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 358,
+          "h": 612,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 358,
+          "h": 639,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 358,
+          "h": 583,
+          "previewW": 322,
+          "previewH": 201,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 358,
+          "h": 579,
+          "previewW": 332,
+          "previewH": 208,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 358,
+          "h": 573,
+          "previewW": 332,
+          "previewH": 208,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 358,
+          "h": 532,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 358,
+          "h": 507,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 358,
+          "h": 532,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 358,
+          "h": 532,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 358,
+          "h": 557,
+          "previewW": 332,
+          "previewH": 166,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 390
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "filter": "all",
+      "cardCount": 16,
+      "maxHeight": 673,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 288,
+          "h": 648,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 288,
+          "h": 648,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-marlevox",
+          "w": 288,
+          "h": 600,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-gem-puzzle",
+          "w": 288,
+          "h": 673,
+          "previewW": 252,
+          "previewH": 158,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-sigma-cad",
+          "w": 288,
+          "h": 566,
+          "previewW": 262,
+          "previewH": 164,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 288,
+          "h": 590,
+          "previewW": 262,
+          "previewH": 164,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 288,
+          "h": 558,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 288,
+          "h": 533,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 288,
+          "h": 508,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 288,
+          "h": 477,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 288,
+          "h": 557,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 288,
+          "h": 582,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 288,
+          "h": 502,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 288,
+          "h": 638,
+          "previewW": 262,
+          "previewH": 131,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 320
+    },
+    {
+      "lang": "ru",
+      "width": 1857,
+      "filter": "Автоматизация",
+      "cardCount": 5,
+      "maxHeight": 704,
+      "cards": [
+        {
+          "id": "project-ai-order-intake",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-operations-control",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-store-crm",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-school-crm",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-ai-lab-document-intake",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "ru",
+      "width": 1857,
+      "filter": "Веб-приложение",
+      "cardCount": 2,
+      "maxHeight": 359,
+      "cards": [
+        {
+          "id": "project-marlevox",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-calculation-tools",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "ru",
+      "width": 1857,
+      "filter": "Игры",
+      "cardCount": 2,
+      "maxHeight": 359,
+      "cards": [
+        {
+          "id": "project-gem-puzzle",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-react-game",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    },
+    {
+      "lang": "ru",
+      "width": 1857,
+      "filter": "Инструменты",
+      "cardCount": 7,
+      "maxHeight": 704,
+      "cards": [
+        {
+          "id": "project-sigma-cad",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-live-studio",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-video-analysis",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-ar-experiment",
+          "w": 867,
+          "h": 359,
+          "previewW": 408,
+          "previewH": 255,
+          "orientation": "row",
+          "gap": 15
+        },
+        {
+          "id": "project-tube-parser",
+          "w": 573,
+          "h": 680,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-audio-workflow",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        },
+        {
+          "id": "project-interactive-events",
+          "w": 573,
+          "h": 704,
+          "previewW": 537,
+          "previewH": 335,
+          "orientation": "column",
+          "gap": 15
+        }
+      ],
+      "issues": [],
+      "scrollWidth": 1857
+    }
+  ],
+  "issues": [],
+  "errors": []
+}
