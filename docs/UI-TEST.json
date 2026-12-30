@@ -1,0 +1,26 @@
+{
+  "browser": "158.0.8127.0",
+  "checks": [
+    "desktop: 16 cards, sample chat and demo label",
+    "case detail, Escape, filter, real HTTP chat request and references",
+    "Russian localization and Russian chat",
+    "390px mobile, no horizontal overflow",
+    "order intake actual browser: sample, validation, approval, mock route",
+    "operations actual browser: status change and add synthetic task",
+    "game actual browser: board, hint, valid swap, score/moves"
+  ],
+  "desktop": {
+    "w": 1487,
+    "scroll": 1487,
+    "hero": 410.921875,
+    "grid": 579.71875
+  },
+  "mobile": {
+    "w": 390,
+    "scroll": 390,
+    "grid": 360
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "passed": true
+}

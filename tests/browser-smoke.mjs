@@ -1,0 +1,56 @@
+import {createPortfolioServer} from '../server.mjs';
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const require=createRequire(import.meta.url);
+const {chromium:pw}=require('playwright');
+
+const server=await createPortfolioServer({env:{},rateLimits:{perIp:100,global:100}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const base='http://127.0.0.1:'+server.address().port;
+const browser=await pw.launch({headless:true,...(process.env.BROWSER_EXECUTABLE_PATH?{executablePath:process.env.BROWSER_EXECUTABLE_PATH}:{}),...(process.env.BROWSER_TEST_ARGS?{args:JSON.parse(process.env.BROWSER_TEST_ARGS)}:{})});
+const output=process.env.BROWSER_TEST_OUTPUT||'./browser-test-output'; await fs.mkdir(output,{recursive:true}); let errors=[],consoleErrors=[];
+const page=await browser.newPage({viewport:{width:1487,height:1058},deviceScaleFactor:1});
+page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text())});
+const report={browser:await browser.version(),checks:[]};
+try{
+ await page.goto(base,{waitUntil:'networkidle'});
+ await page.locator('.project-card').first().waitFor();
+ assert.equal(await page.locator('.project-card').count(),16);
+ assert.match(await page.locator('#chat-mode').innerText(),/Demo mode/);
+ await page.screenshot({path:output+'/portfolio-desktop.png',fullPage:false});
+ report.checks.push('desktop: 16 cards, sample chat and demo label');
+ const metrics=await page.evaluate(()=>({w:innerWidth,scroll:document.documentElement.scrollWidth,hero:document.querySelector('.hero').getBoundingClientRect().height,grid:document.querySelector('.project-grid').getBoundingClientRect().top}));
+ assert.ok(metrics.scroll<=metrics.w+1);report.desktop=metrics;
+ await page.locator('#project-ai-order-intake button.link-btn').click();
+ assert.ok(await page.locator('#case-dialog').isVisible());assert.match(await page.locator('#case-body').innerText(),/Client delivered/);
+ await page.keyboard.press('Escape');
+ assert.equal(await page.locator('#case-dialog').isVisible(),false);
+ await page.locator('#filters button').filter({hasText:'Games'}).click();assert.equal(await page.locator('.project-card').count(),2);
+ await page.locator('#filters button').filter({hasText:'All projects'}).click();
+ await page.locator('#chat-input').fill('Can you automate customer requests?');await page.locator('#send').click();
+ await page.locator('#chat-messages .reply').filter({hasText:'workflow'}).first().waitFor();
+ assert.match(await page.locator('#chat-messages').innerText(),/Portfolio cases/);
+ assert.ok(await page.locator('#chat-messages .references a').count()>0);
+ report.checks.push('case detail, Escape, filter, real HTTP chat request and references');
+ await page.locator('#locale').click();assert.equal(await page.locator('html').getAttribute('lang'),'ru');
+ await page.locator('#chat-input').fill('Как автоматизировать входящие заявки?');await page.locator('#send').click();
+ await page.locator('#chat-messages .reply').filter({hasText:'Кейсы из каталога'}).first().waitFor();
+ report.checks.push('Russian localization and Russian chat');
+ await page.setViewportSize({width:390,height:844});await page.reload({waitUntil:'networkidle'});
+ await page.locator('.project-card').first().waitFor();
+ const mobile=await page.evaluate(()=>({w:innerWidth,scroll:document.documentElement.scrollWidth,grid:document.querySelector('.project-grid').getBoundingClientRect().width}));
+ assert.ok(mobile.scroll<=mobile.w+1);report.mobile=mobile;
+ await page.screenshot({path:output+'/portfolio-mobile.png',fullPage:false});
+ report.checks.push('390px mobile, no horizontal overflow');
+ const sub=await browser.newPage({viewport:{width:1280,height:850}});
+ sub.on('pageerror',e=>errors.push(e.message));sub.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text())});
+ await sub.goto(base+'/demo/order-intake');await sub.locator('#sample').click();await sub.locator('#extract').click();assert.match(await sub.locator('#result').innerText(),/notebooks/i);await sub.locator('#approved').check();await sub.locator('#route').click();assert.match(await sub.locator('#logs').innerText(),/MOCK_ROUTED/);await sub.screenshot({path:output+'/portfolio-order-demo.png'});
+ report.checks.push('order intake actual browser: sample, validation, approval, mock route');
+ await sub.goto(base+'/demo/operations');assert.match(await sub.locator('#total').innerText(),/5/);await sub.locator('#status-D-1').selectOption('done');assert.match(await sub.locator('#completed').innerText(),/2/);await sub.locator('#title').fill('Test synthetic task');await sub.locator('#form button[type=submit]').click();assert.match(await sub.locator('#total').innerText(),/6/);await sub.screenshot({path:output+'/portfolio-operations-demo.png'});
+ report.checks.push('operations actual browser: status change and add synthetic task');
+ await sub.goto(base+'/demo/gem-puzzle');assert.equal(await sub.locator('#board button').count(),49);await sub.locator('#hint').click();const hints=sub.locator('#board button.hint');assert.equal(await hints.count(),2);let positions=await hints.evaluateAll(bs=>bs.map(b=>b.dataset.position));await sub.locator('#board button[data-position="'+positions[0]+'"]').click();await sub.locator('#board button[data-position="'+positions[1]+'"]').click();assert.match(await sub.locator('#moves').innerText(),/19/);await sub.screenshot({path:output+'/portfolio-game-demo.png'});
+ report.checks.push('game actual browser: board, hint, valid swap, score/moves');
+ await sub.close();assert.deepEqual(errors,[]);assert.deepEqual(consoleErrors,[]);report.errors=errors;report.consoleErrors=consoleErrors;report.passed=true;
+}catch(e){report.passed=false;report.failure=e.stack;report.errors=errors;report.consoleErrors=consoleErrors;await page.screenshot({path:output+'/portfolio-ui-failed.png'}).catch(()=>{});process.exitCode=1;}
+finally{console.log(JSON.stringify(report,null,2));await fs.writeFile(output+'/portfolio-ui-result.json',JSON.stringify(report,null,2)+'\n');await browser.close();await new Promise(r=>server.close(r));}

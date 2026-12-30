@@ -1,0 +1,573 @@
+[
+  {
+    "slug": "ai-order-intake",
+    "title": {
+      "en": "AI Order Intake",
+      "ru": "AI-приём заявок"
+    },
+    "category": "automation",
+    "status": "client-delivered",
+    "featured": true,
+    "summary": {
+      "en": "A Telegram order-intake agent that connects natural-language requests to business systems.",
+      "ru": "AI-бот в Telegram принимает заявки в свободной форме и передаёт их в системы бизнеса."
+    },
+    "problem": {
+      "en": "Customers described orders in unstructured messages. Staff had to interpret them and enter data in multiple systems.",
+      "ru": "Клиенты описывали заказы свободным текстом. Сотрудникам приходилось разбирать сообщения и вручную переносить данные в несколько систем."
+    },
+    "solution": {
+      "en": "Built an n8n workflow with a language model, API calls and webhooks to recognize requests and route orders. Delivered the solution to a client.",
+      "ru": "Создал сценарий n8n с LLM, API и Webhooks для распознавания запросов и распределения заявок между системами. Передал решение заказчику."
+    },
+    "result": {
+      "en": "Client handover completed. Current usage and measurable savings have not been independently verified.",
+      "ru": "Проект передан заказчику. Текущая эксплуатация и экономия времени не подтверждены независимо."
+    },
+    "stack": [
+      "n8n",
+      "Telegram",
+      "LLM",
+      "API",
+      "Webhooks"
+    ],
+    "demoUrl": "/demo/order-intake",
+    "evidence": {
+      "en": "Practitioner-reported client delivery; the interactive sandbox is a new, synthetic-data recreation, not the original client system.",
+      "ru": "Передача проекта подтверждена рассказом разработчика; интерактивная песочница — новая демонстрация на искусственных данных, а не оригинальная клиентская система."
+    }
+  },
+  {
+    "slug": "operations-control",
+    "title": {
+      "en": "Operations Control",
+      "ru": "Управление задачами"
+    },
+    "category": "automation",
+    "status": "used-in-practice",
+    "featured": true,
+    "summary": {
+      "en": "A personnel task-control system for teams with complex organizational hierarchies.",
+      "ru": "Система постановки и контроля задач персонала со сложной организационной структурой."
+    },
+    "problem": {
+      "en": "Manual reporting and task tracking made it difficult to see responsibilities, deadlines and progress across departments.",
+      "ru": "Ручной учёт задач и отчётности затруднял понимание ответственных, сроков и статусов в подразделениях."
+    },
+    "solution": {
+      "en": "Built a role- and department-aware system for tasks, owners, deadlines, status and reporting using Node.js and SQL.",
+      "ru": "Разработал систему ролей, отделов, задач, ответственных, сроков, статусов и отчётов на Node.js и SQL."
+    },
+    "result": {
+      "en": "Used in a team of approximately 20–50 people according to the developer. Replaced manual tracking; no timed before/after study is available.",
+      "ru": "По данным разработчика, использовалась для 20–50 сотрудников и заменила ручной учёт. Точный замер экономии времени не проводился."
+    },
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "SQL",
+      "Roles",
+      "Reporting"
+    ],
+    "demoUrl": "/demo/operations",
+    "evidence": {
+      "en": "Work history supplied by the developer; the demo contains fictional tasks and is not the client source.",
+      "ru": "Опыт подтверждён сведениями разработчика; демонстратор использует вымышленные задачи и не является клиентским кодом."
+    }
+  },
+  {
+    "slug": "marlevox",
+    "title": {
+      "en": "MarleVox",
+      "ru": "MarleVox"
+    },
+    "category": "web",
+    "status": "local-verified",
+    "featured": true,
+    "summary": {
+      "en": "An educational marketplace with student and tutor journeys, booking and a demo wallet.",
+      "ru": "Образовательный маркетплейс с кабинетами ученика и репетитора, бронированием и демонстрационным кошельком."
+    },
+    "problem": {
+      "en": "Tutoring marketplaces need a connected booking flow, role-specific interfaces and clear account states.",
+      "ru": "Сервис репетиторов требует связанного процесса бронирования, отдельных ролей и прозрачных состояний расчётов."
+    },
+    "solution": {
+      "en": "Developed a WordPress application with tutor profiles, booking, moderation, messages and accounting workflows, then packaged it for local Docker deployment.",
+      "ru": "Развивал WordPress-приложение с анкетами репетиторов, бронированием, модерацией, сообщениями и учётными сценариями, подготовил локальный Docker-запуск."
+    },
+    "result": {
+      "en": "Source and implementation are available in the public repository. Local deployment was exercised previously; active commercial usage and real payments are not claimed.",
+      "ru": "Исходники и реализация доступны в публичном репозитории. Ранее проверялось локальное развёртывание; активное коммерческое использование и реальные платежи не заявляются."
+    },
+    "stack": [
+      "WordPress",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Docker"
+    ],
+    "publicRepo": "https://github.com/Tav25/TutorMarket/tree/marlevox",
+    "evidence": {
+      "en": "Public source branch; verified project documentation. Public safe demo and refreshed screenshots are pending.",
+      "ru": "Публичная ветка и документация проекта. Безопасное публичное демо и актуальные скриншоты ещё предстоит подготовить."
+    }
+  },
+  {
+    "slug": "gem-puzzle",
+    "title": {
+      "en": "Games · Gem Puzzle",
+      "ru": "Игры · Gem Puzzle"
+    },
+    "category": "games",
+    "status": "public-source",
+    "featured": true,
+    "summary": {
+      "en": "An earlier number-sliding puzzle experiment, plus a new playable match-three portfolio demo.",
+      "ru": "Ранний эксперимент с числовыми пятнашками и новый игровый демонстратор «три в ряд»."
+    },
+    "problem": {
+      "en": "Interactive games need responsive input, coherent state transitions, scoring and a clear visual hierarchy.",
+      "ru": "Интерактивная игра требует быстрого управления, согласованных состояний, подсчёта очков и понятного интерфейса."
+    },
+    "solution": {
+      "en": "The original public game has an adjustable 3×3 to 8×8 sliding board, move counter, timer and saves. This portfolio adds a separate match-three demo as an example of a new game loop.",
+      "ru": "Оригинальная публичная игра — пятнашки с полем от 3×3 до 8×8, счётчиком ходов, таймером и сохранением. Для портфолио отдельно создан демонстратор «три в ряд»."
+    },
+    "result": {
+      "en": "The original sliding puzzle source is public in its specific branch; the game here is a separate new showcase.",
+      "ru": "Исходники оригинальных пятнашек доступны в отдельной публичной ветке; игра здесь — новая самостоятельная демонстрация."
+    },
+    "stack": [
+      "HTML5",
+      "JavaScript",
+      "Game logic",
+      "CSS"
+    ],
+    "demoUrl": "/demo/gem-puzzle",
+    "publicRepo": "https://github.com/Tav25/gem-puzzle/tree/gem-puzzle",
+    "evidence": {
+      "en": "Public source branch and the independent portfolio sandbox.",
+      "ru": "Публичная ветка исходного проекта и отдельная песочница портфолио."
+    }
+  },
+  {
+    "slug": "sigma-cad",
+    "title": {
+      "en": "Sigma CAD",
+      "ru": "Sigma CAD"
+    },
+    "category": "tools",
+    "status": "prototype",
+    "featured": true,
+    "summary": {
+      "en": "An experimental browser-based timber CAD and modeling tool.",
+      "ru": "Экспериментальный браузерный CAD для деревянных конструкций и моделирования."
+    },
+    "problem": {
+      "en": "Technical drawings and models need precise geometry and clear views without unnecessary visual complexity.",
+      "ru": "Технические чертежи и модели требуют точной геометрии, понятных проекций и минимум ненужной визуальной сложности."
+    },
+    "solution": {
+      "en": "Developed a web-based engineering prototype with a geometry model, interactive views and design tools.",
+      "ru": "Разрабатывал веб-прототип инженерного приложения с моделью геометрии, интерактивными видами и инструментами проектирования."
+    },
+    "result": {
+      "en": "Internal prototype; 3D interaction and final commercial readiness require more work.",
+      "ru": "Внутренний прототип; трёхмерное взаимодействие и коммерческая готовность требуют дальнейшей работы."
+    },
+    "stack": [
+      "TypeScript",
+      "React",
+      "Three.js",
+      "Vite",
+      "Vitest",
+      "Geometry"
+    ],
+    "evidence": {
+      "en": "Internal project. Public screenshots and isolated geometry demo are planned; no private repository link.",
+      "ru": "Внутренний проект. Планируются публичные снимки и изолированное геометрическое демо; ссылка на закрытый исходник не раскрывается."
+    }
+  },
+  {
+    "slug": "live-studio",
+    "title": {
+      "en": "Live Studio",
+      "ru": "Live Studio"
+    },
+    "category": "live",
+    "status": "local-verified",
+    "featured": true,
+    "summary": {
+      "en": "A virtual comedy host prototype and interactive streaming tools with pre-rendered speech.",
+      "ru": "Прототип виртуального юмористического ведущего и интерактивные инструменты эфиров с готовой озвучкой."
+    },
+    "problem": {
+      "en": "Real-time generated video and speech introduce lag and high compute demands. A lightweight live scene needs reliable playback and safe interaction.",
+      "ru": "Генерация видео и голоса в реальном времени создаёт задержки и нагрузку. Лёгкая сцена требует стабильного звука и безопасных реакций."
+    },
+    "solution": {
+      "en": "Built a browser scene, operator controls, deterministic topic routing and a local prerecorded audio cache. The verified build includes 144 curated jokes and 159 audio clips.",
+      "ru": "Создана браузерная сцена, пульт оператора, маршрутизация тем и локальный кэш заранее озвученных фраз. Проверенная сборка: 144 анекдота и 159 аудиозаписей."
+    },
+    "result": {
+      "en": "39 automated tests passed and actual Chromium audio playback worked. Real TikTok LIVE, OBS on the owner’s PC and monetization eligibility were not verified.",
+      "ru": "Прошли 39 автоматических тестов, подтверждено воспроизведение WAV в Chromium. Реальный TikTok LIVE, OBS на ПК пользователя и доступность монетизации не проверены."
+    },
+    "stack": [
+      "Node.js",
+      "HTML/CSS",
+      "SSE",
+      "TTS",
+      "Web audio"
+    ],
+    "evidence": {
+      "en": "Local automated and browser checks; external live integration is unverified. A public sanitized sample scene is planned.",
+      "ru": "Локальные автоматические и браузерные проверки; реальная трансляция не проверена. Запланирован публичный обезличенный пример сцены."
+    }
+  },
+  {
+    "slug": "store-crm",
+    "title": {
+      "en": "Retail CRM",
+      "ru": "CRM магазина"
+    },
+    "category": "automation",
+    "status": "used-in-practice",
+    "summary": {
+      "en": "A lightweight operational CRM for retail customers, orders and inventory.",
+      "ru": "Практичная CRM для клиентов, заказов и остатков розничного магазина."
+    },
+    "problem": {
+      "en": "Retail staff needed a single place for orders, customer details and stock variations.",
+      "ru": "Магазину требовалась единая система для заказов, клиентов и вариантов товаров."
+    },
+    "solution": {
+      "en": "Implemented a Google Sheets and AppSheet workflow for inventory, customer records and order management.",
+      "ru": "Внедрил систему на Google Sheets и AppSheet с учётом остатков, клиентов и заказов."
+    },
+    "result": {
+      "en": "Used in real work per developer account. No independent ROI measurement is available.",
+      "ru": "По сведениям разработчика, применялась в реальной работе. Независимый замер окупаемости отсутствует."
+    },
+    "stack": [
+      "Google Sheets",
+      "AppSheet",
+      "Data model"
+    ],
+    "evidence": {
+      "en": "Client details and original records are private; a synthetic-data walkthrough is planned.",
+      "ru": "Данные клиентов и оригинальные записи закрыты; запланирована демонстрация с вымышленными данными."
+    }
+  },
+  {
+    "slug": "school-crm",
+    "title": {
+      "en": "School CRM",
+      "ru": "CRM школы"
+    },
+    "category": "automation",
+    "status": "used-in-practice",
+    "summary": {
+      "en": "A simple student records and reporting system using low-code tools.",
+      "ru": "Система учёта учеников и формирования отчётов на low-code инструментах."
+    },
+    "problem": {
+      "en": "Records spread across Word and Excel made searching and reporting inconvenient.",
+      "ru": "Разрозненные Word- и Excel-файлы затрудняли поиск и подготовку отчётов."
+    },
+    "solution": {
+      "en": "Implemented a structured Google Sheets and AppSheet system for the school’s operational records.",
+      "ru": "Создал структурированную систему Google Sheets и AppSheet для оперативного учёта школы."
+    },
+    "result": {
+      "en": "Developer reports use for 100–300 students and a simplified two-step search/report flow. No student records are published.",
+      "ru": "Разработчик сообщает об использовании для 100–300 учеников и упрощении поиска/отчёта до двух действий. Данные учащихся не публикуются."
+    },
+    "stack": [
+      "Google Sheets",
+      "AppSheet",
+      "Reporting"
+    ],
+    "evidence": {
+      "en": "Developer-described real use; synthetic data demo pending.",
+      "ru": "Реальная эксплуатация по сведениям разработчика; демонстрация на искусственных данных запланирована."
+    }
+  },
+  {
+    "slug": "video-analysis",
+    "title": {
+      "en": "Video Event Analysis",
+      "ru": "Анализ видеособытий"
+    },
+    "category": "tools",
+    "status": "prototype",
+    "summary": {
+      "en": "An experimental computer-vision tool for identifying people and zone-crossing events.",
+      "ru": "Экспериментальный инструмент компьютерного зрения для определения людей и пересечений зон."
+    },
+    "problem": {
+      "en": "Detecting a direction-aware event in footage requires temporal tracking and clear boundary logic.",
+      "ru": "Для обнаружения пересечения в нужном направлении требуется временное отслеживание и корректная логика зон."
+    },
+    "solution": {
+      "en": "Worked on a Python video-analysis prototype with detection and event logic.",
+      "ru": "Разрабатывал Python-прототип видеоанализа с детекцией объектов и логикой событий."
+    },
+    "result": {
+      "en": "Prototype; people-only event crossing was not yet reliably verified. No surveillance accuracy claim.",
+      "ru": "Прототип; надёжность определения пересечений только людьми пока не подтверждена. Точность детекции не заявляется."
+    },
+    "stack": [
+      "Python",
+      "OpenCV",
+      "NumPy",
+      "Video processing"
+    ],
+    "evidence": {
+      "en": "Internal experiment; public testing will use staged or synthetic footage.",
+      "ru": "Внутренний эксперимент; для публичной проверки потребуются постановочные или искусственные видео."
+    }
+  },
+  {
+    "slug": "react-game",
+    "title": {
+      "en": "React Game",
+      "ru": "React Game"
+    },
+    "category": "games",
+    "status": "public-source",
+    "summary": {
+      "en": "A React-based game development experiment with a public source branch.",
+      "ru": "Эксперимент по разработке игры на React с публичной веткой исходников."
+    },
+    "problem": {
+      "en": "Explore component-based interactive state and browser interfaces.",
+      "ru": "Исследование компонентного подхода к игровым состояниям и браузерным интерфейсам."
+    },
+    "solution": {
+      "en": "Developed a source branch and generated a separate build branch.",
+      "ru": "Разрабатывал исходную ветку и отдельную ветку сборки."
+    },
+    "result": {
+      "en": "Public code is available. The current published build has not yet been independently tested.",
+      "ru": "Публичный код доступен. Текущая опубликованная сборка ещё не проверена независимо."
+    },
+    "stack": [
+      "React",
+      "JavaScript",
+      "Material UI",
+      "Howler"
+    ],
+    "publicRepo": "https://github.com/Tav25/react-game/tree/develop",
+    "evidence": {
+      "en": "Public source; playable demo pending verification.",
+      "ru": "Публичный исходник; игровая демонстрация ожидает проверки."
+    }
+  },
+  {
+    "slug": "ar-experiment",
+    "title": {
+      "en": "AR Experiment",
+      "ru": "AR-эксперимент"
+    },
+    "category": "tools",
+    "status": "public-source",
+    "summary": {
+      "en": "A public augmented-reality experiment with project assets and scripts.",
+      "ru": "Публичный AR-эксперимент с файлами проекта и скриптами."
+    },
+    "problem": {
+      "en": "Explore interactive augmented-reality content and assets.",
+      "ru": "Исследование интерактивного контента и ресурсов дополненной реальности."
+    },
+    "solution": {
+      "en": "Created a public project containing an AR project file, scripts and textures.",
+      "ru": "Создал публичный проект с файлом AR, скриптами и текстурами."
+    },
+    "result": {
+      "en": "Source assets are available; runtime and original platform compatibility have not been checked.",
+      "ru": "Материалы проекта доступны; запуск и совместимость с исходной платформой не проверены."
+    },
+    "stack": [
+      "Spark AR",
+      "JavaScript",
+      "Interactive media"
+    ],
+    "publicRepo": "https://github.com/Tav25/MainGameV_2",
+    "evidence": {
+      "en": "Public repository; not presented as a browser game.",
+      "ru": "Публичный репозиторий; не выдаётся за браузерную игру."
+    }
+  },
+  {
+    "slug": "tube-parser",
+    "title": {
+      "en": "Tube Parser",
+      "ru": "Tube Parser"
+    },
+    "category": "tools",
+    "status": "public-source",
+    "summary": {
+      "en": "A public code experiment in parsing and data tooling.",
+      "ru": "Публичный эксперимент по парсингу и работе с данными."
+    },
+    "problem": {
+      "en": "Explore programmatic data processing utilities.",
+      "ru": "Исследование программных инструментов обработки данных."
+    },
+    "solution": {
+      "en": "The public repository contains source code and a package manifest.",
+      "ru": "Публичный репозиторий содержит исходный код и манифест пакета."
+    },
+    "result": {
+      "en": "Repository exists; exact current functionality and deployment require review.",
+      "ru": "Репозиторий доступен; точную текущую функциональность и развёртывание надо проверить."
+    },
+    "stack": [
+      "React",
+      "JavaScript",
+      "Data tooling"
+    ],
+    "publicRepo": "https://github.com/Tav25/tube_parser",
+    "evidence": {
+      "en": "Public source; no product capabilities inferred from the name.",
+      "ru": "Публичный исходник; возможности продукта не выводятся из названия."
+    }
+  },
+  {
+    "slug": "audio-workflow",
+    "title": {
+      "en": "Audio Workflow Tools",
+      "ru": "Инструменты аудиопроцессов"
+    },
+    "category": "tools",
+    "status": "prototype",
+    "summary": {
+      "en": "Internal tools for organizing audio releases, track data and metadata workflows.",
+      "ru": "Внутренние инструменты организации аудиорелизов, треков и метаданных."
+    },
+    "problem": {
+      "en": "Large recording collections and release metadata require consistent grouping and checks.",
+      "ru": "Большие коллекции записей и метаданных релизов требуют согласованной организации и проверок."
+    },
+    "solution": {
+      "en": "Explored structured file organization, track matching and metadata tooling.",
+      "ru": "Разрабатывал организацию файлов, сопоставление треков и инструменты метаданных."
+    },
+    "result": {
+      "en": "Internal tooling; public sample using synthetic track metadata is planned.",
+      "ru": "Внутренние инструменты; запланирован публичный пример на вымышленных метаданных."
+    },
+    "stack": [
+      "JSON",
+      "Data workflow"
+    ],
+    "evidence": {
+      "en": "Private data and media are not included. No publishing or commercial results claimed.",
+      "ru": "Закрытые данные и медиа не публикуются. Результаты продаж и публикаций не заявляются."
+    }
+  },
+  {
+    "slug": "interactive-events",
+    "title": {
+      "en": "Interactive Event Studio",
+      "ru": "Студия интерактивных событий"
+    },
+    "category": "live",
+    "status": "prototype",
+    "summary": {
+      "en": "Local interactive scenes responding to streaming event inputs and operator controls.",
+      "ru": "Локальные интерактивные сцены, реагирующие на события трансляции и управление оператором."
+    },
+    "problem": {
+      "en": "Event-driven interfaces require ordered queues, reconnect behavior and manual control.",
+      "ru": "Интерфейс по событиям требует очереди, переподключения и ручного управления."
+    },
+    "solution": {
+      "en": "Developed a series of experimental event-driven browser scenes with local state and media feedback.",
+      "ru": "Разрабатывал серию экспериментальных браузерных сцен с локальным состоянием и медиареакциями на события."
+    },
+    "result": {
+      "en": "Experimental prototypes; platform approval, current live integration and reliability are not claimed.",
+      "ru": "Экспериментальные прототипы; разрешение платформы, текущая интеграция и надёжность не заявляются."
+    },
+    "stack": [
+      "Node.js",
+      "JavaScript",
+      "Event-driven UI"
+    ],
+    "evidence": {
+      "en": "Private source; a sanitized local event simulator is planned.",
+      "ru": "Закрытые исходники; запланирован безопасный локальный симулятор событий."
+    }
+  },
+  {
+    "slug": "calculation-tools",
+    "title": {
+      "en": "Calculation & Utility Tools",
+      "ru": "Калькуляторы и утилиты"
+    },
+    "category": "web",
+    "status": "prototype",
+    "summary": {
+      "en": "Experiments in browser calculators, learning tools and small focused utilities.",
+      "ru": "Эксперименты с браузерными калькуляторами, учебными и специализированными утилитами."
+    },
+    "problem": {
+      "en": "Small repeatable tasks are good candidates for focused browser tools.",
+      "ru": "Небольшие повторяющиеся задачи удобно решать отдельными веб-инструментами."
+    },
+    "solution": {
+      "en": "Developed several focused browser experiments, including calculator and learning interfaces.",
+      "ru": "Разрабатывал небольшие браузерные эксперименты, включая калькуляторы и учебные интерфейсы."
+    },
+    "result": {
+      "en": "Earlier experiments; specific public demos and current functionality need verification.",
+      "ru": "Ранние эксперименты; конкретные публичные демо и текущая функциональность требуют проверки."
+    },
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "evidence": {
+      "en": "Earlier project history; no production claim.",
+      "ru": "История ранних проектов; промышленная эксплуатация не заявляется."
+    }
+  },
+  {
+    "slug": "ai-lab-document-intake",
+    "title": {
+      "en": "AI Lab · Document Intake",
+      "ru": "AI Lab · Разбор документов"
+    },
+    "category": "automation",
+    "status": "planned-demo",
+    "summary": {
+      "en": "Planned experiment: structured extraction, validation and human review of sample documents.",
+      "ru": "Планируемый эксперимент: структурированное извлечение данных, валидация и проверка человеком на образцах документов."
+    },
+    "problem": {
+      "en": "A reliable AI workflow needs validation and human approval rather than blindly trusting generated output.",
+      "ru": "Надёжному AI-процессу нужны валидация и человеческое подтверждение, а не слепое доверие ответу модели."
+    },
+    "solution": {
+      "en": "Planned: synthetic sample data, structured JSON schema, confidence and missing-field checks, review screen and mock export.",
+      "ru": "План: синтетические образцы, JSON-схема, проверка недостающих полей и уверенности, экран проверки и имитация экспорта."
+    },
+    "result": {
+      "en": "Roadmap item, not implemented yet.",
+      "ru": "Пункт дорожной карты, ещё не реализован."
+    },
+    "stack": [
+      "Planned: Node.js",
+      "JSON Schema",
+      "LLM"
+    ],
+    "evidence": {
+      "en": "Planned portfolio demo. No live link or implementation claim.",
+      "ru": "Запланированная демонстрация. Ссылка запуска отсутствует, реализация не заявляется."
+    }
+  }
+]
